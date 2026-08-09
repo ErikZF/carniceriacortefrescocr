@@ -420,12 +420,22 @@ footer .wrap{ display:flex; justify-content:space-between; align-items:center; f
   color: white;
   position:absolute; inset:0;
 }
+
+.home-hero-bg::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    z-index: 1;
+}
+
+.home-hero-title{ color:#ffffff; font-size: clamp(26px, 5.6vw, 48px); max-width:880px; margin-bottom:20px; }
+.home-hero-lead{ color: rgb(255, 255, 255); max-width:520px; margin-bottom:32px; font-weight:900; font-size: 110%}
 .home-hero-inner{
   position:relative; text-align:center; display:flex; flex-direction:column; align-items:center;
+  z-index: 2;
 }
 .tag-on-dark{ background: rgb(5, 5, 5); color: white; font-size: 95%}
-.home-hero-title{ color:#000000; font-size: clamp(26px, 5.6vw, 48px); max-width:880px; margin-bottom:20px; }
-.home-hero-lead{ color: rgb(0, 0, 0); max-width:520px; margin-bottom:32px; font-weight:900; font-size: 110%}
 .hero-ctas{ display:flex; gap:14px; flex-wrap:wrap; justify-content:center; }
 
 /* ---------- Página "Nosotros" ---------- */
