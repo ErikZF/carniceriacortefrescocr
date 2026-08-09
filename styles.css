@@ -188,7 +188,7 @@ nav.wrap{
 
 /* ---------- PAGE HERO (banner interno para páginas que no son inicio) ---------- */
 .page-hero{
-    background-image: url('/banners_carniceria/banner_productos.png');
+    background-image: url('banners_carniceria/banner_productos.png');
     background-size: cover;
     background-position: center;
     color: #fff;
@@ -412,7 +412,7 @@ footer .wrap{ display:flex; justify-content:space-between; align-items:center; f
 
 
 .home-hero-bg{
-  background-image: url("/banners_carniceria/banner_carniceria_inicio.jpg");
+  background-image: url("banners_carniceria/banner_carniceria_inicio.jpg");
   background-size: cover;
   background-position: center;
   height: 100%;
