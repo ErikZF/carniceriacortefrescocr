@@ -27,14 +27,45 @@ catTabs.forEach(tab => {
   });
 });
 
-// Formularios (demo — conectar a un servicio real: WhatsApp, Formspree, EmailJS, etc.)
-const genericForm = document.getElementById('contactForm') || document.getElementById('orderForm');
-const genericMsg = document.getElementById('formMsg');
-if(genericForm){
-  genericForm.addEventListener('submit', (e) => {
+// Formulario de pedido -> WhatsApp
+const orderForm = document.getElementById('orderForm');
+const orderMsg = document.getElementById('formMsg');
+
+const WHATSAPP_NUMBER = "50687401660";
+
+if (orderForm) {
+  orderForm.addEventListener('submit', (e) => {
     e.preventDefault();
-    if(genericMsg){ genericMsg.style.display = 'block'; }
-    genericForm.reset();
+
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const items = document.getElementById('items').value.trim();
+    const method = document.getElementById('method').value;
+    const date = document.getElementById('date').value;
+
+    let mensaje = `¡Hola! Quiero hacer un pedido en Corte Fresco.%0A%0A`;
+    mensaje += `*Nombre:* ${name}%0A`;
+    mensaje += `*Teléfono:* ${phone}%0A`;
+    mensaje += `*Pedido:* ${items}%0A`;
+    mensaje += `*Entrega:* ${method}%0A`;
+    if (date) mensaje += `*Fecha deseada:* ${date}%0A`;
+
+    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${mensaje}`;
+
+    window.open(url, '_blank');
+
+    if (orderMsg) { orderMsg.style.display = 'block'; }
+    orderForm.reset();
   });
 }
 
+// Formulario de contacto genérico (si tienes otro formulario con id="contactForm", queda igual que antes)
+const genericForm = document.getElementById('contactForm');
+const genericMsg = document.getElementById('formMsg');
+if (genericForm) {
+  genericForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (genericMsg) { genericMsg.style.display = 'block'; }
+    genericForm.reset();
+  });
+}
