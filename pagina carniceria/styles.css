@@ -1,0 +1,500 @@
+/*
+  ==========================================================
+  GUÍA RÁPIDA DE PERSONALIZACIÓN
+  ==========================================================
+  1) Cambia los colores de la carnicería aquí abajo, en :root.
+    Este archivo lo comparten TODAS las páginas del sitio.
+  2) En cada página HTML, busca el texto entre [[dobles
+    corchetes]]: son los textos e imágenes a editar.
+  3) Las imágenes son bloques de color con un ícono. Para
+    poner fotos reales, reemplaza el div.img-slot por:
+    <img src="ruta-de-la-foto.jpg" alt="descripción">
+  ==========================================================
+*/
+
+:root{
+  --bg: #F7F2EA;
+  --surface: #f3f2f2;
+  --ink: #eee6e4;
+  --ink-soft: #0a0806;
+  --line: #E6DECF;
+  --accent: #960a03;
+  --accent-dark: #641F1B;
+  --accent-bg: #F1E0D8;
+  --kraft: #C9A669;
+  --kraft-dark: #A5824C;
+  --night: #1C1512;
+
+  --font-display: 'Oswald', sans-serif;
+  --font-body: 'Work Sans', sans-serif;
+  --font-tag: 'IBM Plex Mono', monospace;
+
+  --radius: 14px;
+  --maxw: 1180px;
+}
+
+*{ box-sizing: border-box; }
+html{ scroll-behavior: smooth; }
+body{
+  margin:0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+
+
+
+img{ max-width:50%; display:block; }
+a{ color:inherit; text-decoration:none; }
+ul{ list-style:none; margin:0; padding:0; }
+section{ padding: 90px 24px; }
+.wrap{ max-width: var(--maxw); margin: -10px auto;}
+
+h1,h2,h3{
+  font-family: var(--font-display); font-weight:600; margin:0;
+  text-transform: uppercase; letter-spacing: 0.01em;
+}
+h2{ font-size: clamp(26px, 3.6vw, 38px); }
+h3{ font-size: 18px; }
+p{ margin:0; }
+.lead{ color: rgb(255, 255, 255); font-size: 17px; font-family: var(--font-body); text-transform:none; text-align:center; font-weight: bolder;}
+
+.section-alt h2{
+  color: white;
+  text-align:center;
+}
+
+.tag{
+  font-family: var(--font-tag);
+  font-size: 90%;
+  letter-spacing: 0.04em;
+  color: white;
+  background: var(--accent);
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  margin-bottom: 20px;
+}
+.tag::before{ content:""; }
+.tag::after{ content:""; }
+
+/* ----------------BOTONES ----------------*/
+
+.btn-pedido{
+  margin: 0 auto;
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  padding: 14px 26px;
+  border-radius: 8px;
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  font-size: 14.5px;
+  cursor:pointer;
+  border: 3px solid transparent;
+  transition: transform .15s ease, background .15s ease, border-color .15s ease, color;
+}
+
+.btn:hover {
+    background:#030303;
+    color: white;
+}
+
+.btn-primary{ background: var(--accent); color:#fff; }
+.btn-primary:hover{ transform: translateY(-2px); background: var(--accent-dark);}
+.btn-ghost{ background: white; border-color: black; color: black; }
+.btn-ghost:hover{ border-color: white; background:var(--accent); color: white; border-color:black; transform: translateY(-2px);}
+.btn-ghost-light{ background: black; border-color: rgba(2, 1, 1, 0.877); color:white; }
+.btn-ghost-light:hover{ border-color: #fff; transform: translateY(-2px); color:black; background: white; }
+
+/* ---------- NAV ---------- */
+header{
+  position: sticky; top:0; z-index: 50;
+  background: rgb(0, 0, 0);
+}
+nav.wrap{
+  display:flex; align-items:center; justify-content:space-between;
+  padding: 16px 24px; max-width: var(--maxw); margin:0 auto;
+}
+.logo{ font-family: var(--font-display); font-weight:700; font-size:21px; text-transform:uppercase; letter-spacing:0.02em; }
+.logo span{ color: var(--accent); }
+.nav-links{ display:flex; gap:30px; font-size:14.5px; font-weight:500; font-family: var(--font-display); text-transform:uppercase; letter-spacing:0.02em; }
+.nav-links a{ opacity:0.75; padding-bottom:4px; border-bottom: 2px solid transparent; }
+.nav-links a:hover{ opacity:1; }
+.nav-links a.active{ opacity:1; border-color: var(--accent); }
+.nav-cta{ display:flex; align-items:center; gap:20px; }
+.burger{ display:none; background:none; border:none; cursor:pointer; }
+.burger span{ display:block; width:22px; height:2px; background:var(--ink); margin:5px 0; }
+
+@media (max-width: 900px){
+  .nav-links{
+    position:absolute; top:100%; left:0; right:0;
+    background: var(--surface);
+    flex-direction: column; padding: 24px; gap:18px;
+    border-bottom: 1px solid var(--line);
+    display:none;
+  }
+  .nav-links.open{ display:flex; }
+  .burger{ display:block; }
+}
+
+/* ---------- MIS SECCIONES ---------- */
+
+.cards-seccion{
+  margin:0 auto;
+  background-color: black;
+}
+
+
+.seccion-testimonios{
+  background-color: black;
+}
+
+.seccion-testimonios h2{
+  color: white;
+  text-align:center;
+}
+
+.section-catalogo{
+  background-color: black;
+  color: white;
+  text-align:center;
+}
+
+.section-about{
+  background-color: black;
+  color: white;
+}
+
+.section-contacto{
+  background-color: black;
+  color: white;
+}
+
+.section-ubicaciones{
+  background-color: black;
+  color: white;
+}
+
+/* ---------- PAGE HERO (banner interno para páginas que no son inicio) ---------- */
+.page-hero{
+    background-image: url('/banners_carniceria/banner_productos.png');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 8% 6%;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.page-hero::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45); /* Ajusta este valor */
+    z-index: 1;
+}
+
+.page-hero > *{
+    position: relative;
+    z-index: 2;
+}
+
+.page-hero .tag{ background: rgb(0, 0, 0); color: white; }
+.page-hero h1{ color: white; font-size: clamp(32px, 5vw, 48px); }
+.page-hero .lead{ color: white; max-width:560px; margin: 14px auto 0; }
+
+/* ---------- SECTION HEAD ---------- */
+.section-head{ margin-bottom: 48px; max-width: 100%; }
+.section-head.center{ margin-left:auto; margin-right:auto; text-align:center; }
+.section-head .lead{ margin-top:14px; }
+.divider{ border:none; border-top: 1px dashed var(--line); margin: 0 0 48px; }
+
+/* ---------- IMG SLOT ---------- */
+.img-slot{
+  background:
+    radial-gradient(circle, var(--line) 1px, transparent 1px) 0 0/16px 16px,
+    var(--accent-bg);
+  display:flex; align-items:center; justify-content:center; color: var(--accent);
+  border-radius: var(--radius); 
+}
+
+.img-slot img{
+  max-width:100%; height:100%; object-fit:cover;
+}
+
+/* ---------- GRIDS / CARDS ---------- */
+.grid-2{ display:grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.grid-3{ display:grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.grid-4{ display:grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+
+.card{
+  background: linear-gradient( 180deg,#000000 0%, #1a0000 35%,#700101 70%,#8b0000 100%); border: 1px solid black; border-radius: var(--radius);
+  padding: 28px 24px;
+}
+.card .icon{
+  width:44px; height:44px; border-radius:10px;
+  background: transparent; color: white;
+  display:flex; align-items:center; justify-content:center; margin-bottom:18px;
+}
+.card h3{ margin-bottom:10px; text-transform:none; font-family: var(--font-body); font-weight:700; text-align:center;}
+.card p{ color: white ; font-size:14.5px; }
+
+/* ---------- PRODUCT / CUT CARDS (etiqueta de carnicería) ---------- */
+.product-card{
+  background: linear-gradient( 180deg,#000000 60%, #1a0000 65%,#700101 85%,#8b0000 90%); border-radius: var(--radius);
+  overflow:hidden; position:relative;
+}
+.product-card .img-slot{ aspect-ratio: 4/2.8; border-radius:0; }
+.product-card .img-slot svg{ width:38px; height:38px; }
+.product-body{ padding: 20px 20px 22px; }
+.product-body h3{ text-transform:none; font-family: var(--font-body); font-weight:700; font-size:16.5px; margin-bottom:6px; }
+.product-desc{ color: white; font-size:13.8px; margin-bottom:16px; min-height: 40px; }
+.product-footer{ display:flex; align-items:center; justify-content:space-between; }
+.price-tag{
+  font-family: var(--font-tag); font-size:13px; color: black;
+  background: white; padding: 5px 10px; border-radius: 6px;
+}
+.cut-badge{
+  position:absolute; top:14px; left:14px;
+  font-family: var(--font-tag); font-size:11px; letter-spacing:0.03em;
+  background: white; color: #960a03;
+  padding: 5px 10px; border-radius: 999px;
+}
+
+/* ---------- CATEGORY TABS (usado en productos.html) ---------- */
+.cat-tabs{ display:flex; gap:10px; flex-wrap:wrap; margin-bottom: 40px; }
+.cat-tab{
+  font-family: var(--font-display); text-transform:uppercase; letter-spacing:0.03em; font-size:13px;
+  padding: 10px 20px; border-radius: 999px; border:1px solid var(--line);
+  background: var(--surface); cursor:pointer; color: var(--ink-soft);
+}
+.cat-tab.active{ background: var(--accent); border-color: var(--accent); color:#fff; }
+.cat-panel{ display:none; }
+.cat-panel.active{ display:block; }
+
+/* ---------- STATS ---------- */
+.stats-row{ display:flex; gap:36px; flex-wrap:wrap; margin-top: 32px; }
+.stat .num{ font-family: var(--font-display); font-size: 28px; font-weight:700; color: #960a03; }
+.stat .lbl{ font-size:13px; color: black; text-transform:uppercase; letter-spacing:0.02em; }
+
+.lbl-light{ font-size:13px; color: white; text-transform:uppercase; letter-spacing:0.02em; }
+
+/* ---------- TESTIMONIOS ---------- */
+.quote-card{
+  background: white; border:1px solid var(--line); border-radius: var(--radius);
+  padding: 30px;
+}
+.quote-mark{ font-family: var(--font-display); font-size: 42px; color: var(--accent); line-height:1; margin-bottom:6px; }
+.quote-card p.quote{ font-size:15px; margin-bottom:20px; font-family: var(--font-body); color: black;}
+.person{ display:flex; align-items:center; gap:12px; }
+.avatar{ width:38px; height:38px; border-radius:50%; background:var(--accent-bg); color:var(--accent-dark); display:flex; align-items:center; justify-content:center; font-weight:700; font-family:var(--font-display); font-size:13px; }
+.person .name{ font-weight:600; font-size:14px; font-family: var(--font-body); color: black; }
+.person .role{ font-size:12.5px; color:var(--ink-soft); font-family: var(--font-body); }
+
+/* ---------- GALLERY ---------- */
+.gallery-grid{ display:grid; grid-template-columns: repeat(4,1fr); gap:16px; }
+.gallery-grid .img-slot{ aspect-ratio: 1/1; }
+.gallery-grid .img-slot svg{ width:28px; height:28px; }
+
+/* ---------- CTA BAND ---------- */
+.cta-band{
+  background: white; color:black; border-radius: 18px;
+  margin: 0 7%; padding: 44px 20px;
+}
+.cta-band .wrap{ display:flex; align-items:center; justify-content:space-between; gap:28px; flex-wrap:wrap; }
+.cta-band h2{ color:black; max-width:480px; }
+.cta-band .lead{ color: rgba(0,0,0,0.7); }
+
+/* ---------- FORMS (contacto / pedidos) ---------- */
+form{ display:flex; flex-direction:column; gap:16px; }
+.form-row{ display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+label{ font-size:12.5px; font-weight:600; margin-bottom:6px; display:block; color: var(--ink-soft); text-transform:uppercase; letter-spacing:0.03em; }
+input, select, textarea{
+  width:100%; padding: 13px 14px; border-radius:9px;
+  border:1px solid var(--line); background: var(--surface);
+  font-family: var(--font-body); font-size:15px; color: var(--ink);
+}
+input:focus, select:focus, textarea:focus{ outline:none; border-color: var(--accent); }
+textarea{ resize: vertical; min-height:110px; }
+.form-msg{ font-size:14px; color: var(--accent-dark); display:none; margin-top:4px; }
+
+.info-card{
+  background: white; border-radius: var(--radius); padding: 30px;
+  display:flex; flex-direction:column; gap:20px; height:fit-content;
+}
+.info-item{ display:flex; gap:14px; align-items:flex-start; }
+.info-item .icon{
+  width:36px; height:36px; border-radius:8px; background:black; color: white;
+  display:flex; align-items:center; justify-content:center; flex-shrink:0;
+}
+.info-item .lbl{ font-size:12px; color: black; margin-bottom:2px; text-transform:uppercase; letter-spacing:0.02em; }
+.info-item .val{ font-weight:600; font-size:14.5px; font-family: var(--font-body); color: black; }
+.hours-list{ font-size:14px;}
+.hours-list li{ display:flex; justify-content:space-between; padding:4px 0; color: black;}
+.hours-list li span:last-child{ color: black;}
+
+.method{ 
+  color:#000000;
+}
+
+.date{ 
+  color:#000000;
+}
+
+/* ---------- FOOTER ---------- */
+
+.mi-footer{
+  background: #a30c04; color:white;
+}
+
+.img-footer{
+  height: 85px; 
+  width: auto;       
+  max-width: none;    
+  display: block;
+}
+
+footer{ padding: 40px 24px 30px; }
+footer .wrap{ display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px; }
+.footer-links{ display:flex; gap:22px; font-size:13.5px; color:var(--ink-soft); font-family: var(--font-display); text-transform:uppercase; letter-spacing:0.02em; color:white; }
+.footer-copy{ font-size:13px; color: white; }
+
+/* ---------- SCROLL REVEAL ---------- */
+/* Por defecto el contenido es visible (sin JS no se pierde nada). */
+/* Solo si el script se ejecuta (clase .js en <html>) se oculta para animar la entrada al hacer scroll. */
+.js .reveal{ opacity:0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.show{ opacity:1; transform:none; }
+
+/* ---------- UTILIDADES (reemplazan los estilos en línea) ---------- */
+
+/* Botón "Hacer pedido" del menú de navegación, en las 4 páginas */
+.btn-cta-sm{ padding: 10px 20px; }
+
+/* Franja alterna de fondo blanco con líneas arriba/abajo, usada entre secciones */
+.section-alt{ background: black;}
+
+/* Sección que envuelve la banda de llamado a la acción (le da aire debajo) */
+.section-cta{ padding-bottom: 96px; background: black; }
+
+
+/* Texto pequeño bajo la banda de llamado a la acción */
+
+
+.cta-title{ 
+  font-size: clamp(20px, 3.6vw, 28px); max-width:480px; text-align:center; margin:0 auto 10px;
+}
+
+.cta-lead{ margin-top:10px; margin-right: 20px; }
+
+/* Logo del footer, más pequeño que el del header */
+.logo-footer{ font-size:16px; }
+
+/* Enlace "ver todo" centrado, con espacio arriba */
+.view-all{ text-align:center; margin-top:40px; }
+
+/* ---------- HERO de la página de inicio ---------- */
+.home-hero{
+  background: var(--night); color:#fff; position:relative;
+
+}
+
+
+.home-hero-bg{
+  background-image: url("/banners_carniceria/banner_carniceria_inicio.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 100%;
+  color: white;
+  position:absolute; inset:0;
+}
+.home-hero-inner{
+  position:relative; text-align:center; display:flex; flex-direction:column; align-items:center;
+}
+.tag-on-dark{ background: rgb(5, 5, 5); color: white; font-size: 95%}
+.home-hero-title{ color:#000000; font-size: clamp(26px, 5.6vw, 48px); max-width:880px; margin-bottom:20px; }
+.home-hero-lead{ color: rgb(0, 0, 0); max-width:520px; margin-bottom:32px; font-weight:900; font-size: 110%}
+.hero-ctas{ display:flex; gap:14px; flex-wrap:wrap; justify-content:center; }
+
+/* ---------- Página "Nosotros" ---------- */
+.about-grid{ display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
+.img-tall{ aspect-ratio: 4/3.6; }
+.lead-mt{ margin-top:16px; }
+.card-center{ text-align:center; }
+.avatar-slot{ aspect-ratio:1/1; border-radius:50%; margin:0 auto 18px; width:110px; }
+
+/* ---------- Página de contacto / pedidos ---------- */
+.order-grid{
+  display:grid; grid-template-columns: 1fr 0.85fr; gap:56px;
+  max-width: 100%; margin:0 auto; padding-left:10%; padding-right: 10%;
+}
+.form-title{ margin-bottom:14px; text-align:center; }
+.form-lead{ margin-bottom:28px; }
+.btn-align-start{ align-self:flex-start; }
+.lbl-spaced{ margin-bottom:8px; color: black;}
+.map-slot{ aspect-ratio: 21/7; }
+.map-caption{ text-align:center; margin-top:14px; font-size:13.5px; }
+
+/* ---------- DOS UBICACIONES ---------- */
+
+.map-slot{
+  aspect-ratio: 4/2.6;      /* proporción del recuadro del mapa */
+  border-radius: var(--radius);
+  width: 100%;
+  border: 0;                 /* quita el borde por defecto del iframe */
+}
+
+.locations-grid{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  background:white;
+  border-radius: var(--radius);
+  max-width: 100%; 
+}
+.location-col{ padding: 10px 40px; }
+.location-col:first-child{
+  padding-left: 5%;
+  border-right: 1px dashed var(--line);   /* la línea divisoria del medio */
+}
+.location-col:last-child{ padding-right: 5%; }
+.location-title{
+  text-transform:none; font-family: var(--font-body); font-weight: 900;
+  font-size:29px; margin-bottom:20px; color: black; max-width: 100%; 
+}
+.location-info{
+  display:flex; flex-direction:column; gap:16px; margin-bottom:26px;
+}
+.location-col .map-slot{ aspect-ratio: 4/2.6; }
+
+@media (max-width: 900px){
+  .locations-grid{ grid-template-columns: 1fr; gap:44px; }
+  .location-col{ padding: 0; }
+  .location-col:first-child{
+    border-right: none;
+    border-bottom: 1px dashed var(--line);
+    padding-bottom: 40px;
+  }
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px){
+  .grid-2{ grid-template-columns: 1fr; }
+  .grid-3{ grid-template-columns: 1fr; }
+  .grid-4{ grid-template-columns: repeat(2,1fr); }
+  .gallery-grid{ grid-template-columns: repeat(2,1fr); }
+  .form-row{ grid-template-columns: 1fr; }
+  .about-grid{ grid-template-columns: 1fr; }
+  .order-grid{ grid-template-columns: 1fr; padding-left:0; padding-right:0; }
+  section{ padding: 60px 20px; }
+}

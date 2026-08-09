@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<script>document.documentElement.classList.add("js");</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Corte Fresco</title>
+<link rel="icon" type="image/png" href="/imagenes_carniceria/logo_corte_fresco.jpg">
+<meta name="description" content="[[Descripción corta del catálogo de productos]]">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <div class="logo"> <img class="img" src="/imagenes_carniceria/logo_corte_fresco.jpg" alt="Logo de la carniceria"></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" >Inicio</a></li>
+      <li><a href="productos.html" class="active">Productos</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="contacto.html" class="btn btn-primary btn-cta-sm">Hacer pedido</a>
+      <button class="burger" id="burgerBtn" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<section class="page-hero" id="banner_productos">
+  <div class="tag">catálogo</div>
+  <h1>Nuestros productos</h1>
+  <p class="lead home-hero-lead">Explora nuestra amplia selección de cortes de carne fresca.</p>
+</section>
+
+<section class="section-catalogo">
+  <div class="wrap reveal">
+    <div class="cat-tabs" id="catTabs">
+      <div class="cat-tab active" data-tab="res">Res</div>
+      <div class="cat-tab" data-tab="cerdo">Cerdo</div>
+      <div class="cat-tab" data-tab="pollo">Pollo</div>
+      <div class="cat-tab" data-tab="embutidos">Embutidos</div>
+    </div>
+
+    <div class="cat-panel active" id="panel-res">
+      <div class="grid-4">
+        <div class="product-card">
+          <div class="cut-badge">res</div>
+          <div class="img-slot"><img src="/imagenes_carniceria/lomo_fino_productos.jpg" alt="lomo fino"></div>
+          <div class="product-body">
+            <h3>Lomo fino</h3>
+            <p class="product-desc">Destaca por su suavidad y sabor delicado, perfecto para asar o cocinar a la plancha.</p>
+            <div class="product-footer"><span class="price-tag">₡11.950 / kg</span></div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="cut-badge">res</div>
+          <div class="img-slot"><img src="/imagenes_carniceria/punta_de_anca_productos.jpg" alt="punta de anca"></div>
+          <div class="product-body">
+            <h3>Punta de anca</h3>
+            <p class="product-desc">Corte jugoso y de gran sabor, ideal para parrilla, asados y ocasiones especiales.</p>
+            <div class="product-footer"><span class="price-tag">₡9.450 / kg</span></div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="cut-badge">res</div>
+          <div class="img-slot"><img src="/imagenes_carniceria/costillas_de_res_productos.jpg" alt="costilla de res"></div>
+          <div class="product-body">
+            <h3>Costilla de res</h3>
+            <p class="product-desc">Corte con excelente marmoleo y jugosidad, perfecto para parrilla, horno o cocción lenta.</p>
+            <div class="product-footer"><span class="price-tag">₡5.950 / kg</span></div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="cut-badge">res</div>
+          <div class="img-slot"><img src="/imagenes_carniceria/carne_molida_productos.jpg" alt="carne molida"></div>
+          <div class="product-body">
+            <h3>Carne molida</h3>
+            <p class="product-desc">Carne fresca y versátil, ideal para preparar hamburguesas, albóndigas, tacos y más.</p>
+            <div class="product-footer"><span class="price-tag">₡4.850 / kg</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cat-panel" id="panel-cerdo">
+      <div class="grid-4">
+        <div class="product-card">
+          <div class="cut-badge">cerdo</div>
+          <div class="img-slot"><img src="/imagenes_carniceria/costilla_ahumada_productos.jpg" alt="costilla ahumada"></div>
+          <div class="product-body">
+            <h3>Costilla ahumada</h3>
+            <p class="product-desc">Con un delicioso sabor ahumado, perfecta para parrillas, sopas y recetas tradicionales.</p>
+            <div class="product-footer"><span class="price-tag">₡7.950 / kg</span></div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="cut-badge">cerdo</div>
+          <div class="img-slot"><img src="/imagenes_carniceria/chuleta_cerdo_productos.jpg" alt="chuleta"></div>
+          <div class="product-body">
+            <h3>Chuleta</h3>
+            <p class="product-desc">Corte tierno, jugoso y lleno de sabor ideal para asar, freír o cocinar a la plancha.</p>
+            <div class="product-footer"><span class="price-tag">₡5.250 / kg</span></div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="cut-badge">cerdo</div>
+          <div class="img-slot"><img src="/imagenes_carniceria/lomo_cerdo_productos.jpg" alt="lomo de cerdo"></div>
+          <div class="product-body">
+            <h3>Lomo de cerdo</h3>
+            <p class="product-desc">Carne magra, tierna y llena de sabor, perfecta para hornear, asar o preparar a la parrilla.</p>
+            <div class="product-footer"><span class="price-tag">₡6.950 / kg</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cat-panel" id="panel-pollo">
+      <div class="grid-4">
+        <div class="product-card">
+          <div class="cut-badge">pollo</div>
+          <div class="img-slot"><img src="/imagenes_carniceria/pechuga_pollo_productos.jpg" alt="pechuga de pollo"></div>
+          <div class="product-body">
+            <h3>Pechuga de pollo</h3>
+            <p class="product-desc">Corte fresco y bajo en grasa, ideal para recetas saludables y de todos los días.</p>
+            <div class="product-footer"><span class="price-tag">₡4.200 / kg</span></div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="cut-badge">pollo</div>
+          <div class="img-slot"><img src="/imagenes_carniceria/muslo_de_pollo_productos.jpg" alt="muslo de pollo"></div>
+          <div class="product-body">
+            <h3>Muslo de pollo</h3>
+            <p class="product-desc">Jugoso y lleno de sabor, perfecto para hornear, freír o preparar a la parrilla.</p>
+            <div class="product-footer"><span class="price-tag">₡3.750 / kg</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cat-panel" id="panel-embutidos">
+      <div class="grid-4">
+        <div class="product-card">
+          <div class="cut-badge">embutido</div>
+          <div class="img-slot"><img src="/imagenes_carniceria/chorizo_casero_productos.jpg" alt="chorizo casero"></div>
+          <div class="product-body">
+            <h3>Chorizo casero</h3>
+            <p class="product-desc">Elaborado con ingredientes seleccionados y un sabor tradicional que realza cualquier parrillada.</p>
+            <div class="product-footer"><span class="price-tag">₡5.950 / kg</span></div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="cut-badge">embutido</div>
+          <div class="img-slot"><img src="/imagenes_carniceria/jamon_productos.jpg" alt="jamón artesanal"></div>
+          <div class="product-body">
+            <h3>Jamón artesanal</h3>
+            <p class="product-desc">Fresco, de excelente calidad y perfecto para sándwiches, desayunos y múltiples preparaciones.</p>
+            <div class="product-footer"><span class="price-tag">₡6.850 / kg</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-cta">
+  <div class="cta-band reveal">
+    <div class="wrap">
+      <div>
+        <h2 class="cta-title">¿No encuentras lo que buscas?</h2>
+        <p class="lead cta-lead">Contáctenos y con gusto le ayudaremos a encontrar el corte que necesita o prepararemos su pedido especial, ya sea para el hogar, su negocio o compras al por mayor.</p>
+      </div>
+      <a href="contacto.html" class="btn btn-primary btn-pedido">Contáctanos</a>
+    </div>
+  </div>
+</section>
+
+<footer class="mi-footer">
+  <div class="wrap">
+    <div class="logo logo-footer"><img class="img-footer" src="/imagenes_carniceria/Corte_fresco_invertido.jpg" alt="Logo de la carniceria"></div>
+    <ul class="footer-links">
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <div class="footer-copy">© 2026 Corte Fresco. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<script>document.documentElement.classList.add("js");</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Corte Fresco</title>
+<link rel="icon" type="image/png" href="/imagenes_carniceria/logo_corte_fresco.jpg">
+<meta name="description" content="[[Descripción corta de la carnicería para buscadores, 1-2 frases]]">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <div class="logo"> <img class="img" src="/imagenes_carniceria/logo_corte_fresco.jpg" alt="Logo de la carniceria"></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Inicio</a></li>
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="contacto.html" class="btn btn-primary btn-cta-sm">Hacer pedido</a>
+      <button class="burger" id="burgerBtn" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+  <section class="home-hero">
+  <div class="home-hero-bg" id="miParallax"></div>
+  <div class="wrap home-hero-inner">
+    <div class="tag tag-on-dark">carnicería artesanal / desde 19XX</div>
+    <h1 class="home-hero-title">La mejor carne, fresca todos los días.</h1>
+    <p class="lead home-hero-lead"> Cortes seleccionados con la calidad que su familia merece. Atención personalizada y el sabor que hace la diferencia.</p>
+    <div class="hero-ctas">
+      <a href="productos.html" class="btn btn-primary">Ver productos</a>
+      <a href="contacto.html" class="btn btn-ghost-light">Hacer un pedido</a>
+    </div>
+  </div>
+</section>
+
+<section class="cards-seccion">
+  <div class="wrap reveal">
+    <div class="grid-3">
+      <div class="card">
+        <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <h3>Ganadería local</h3>
+        <p>Trabajamos con proveedores locales comprometidos con la calidad, garantizando carnes frescas y de origen confiable en cada corte</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></div>
+        <h3>Cortes a mano</h3>
+        <p>Nuestros carniceros preparan cada corte con precisión y dedicación para ofrecerle la calidad y presentación que usted merece.</p>
+      </div>
+      <div class="card">
+        <div class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3>Siempre fresco</h3>
+        <p>Mantenemos estrictos controles de frescura y almacenamiento para que cada producto llegue a su mesa en las mejores condiciones.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-alt">
+  <div class="wrap reveal">
+    <div class="section-head">
+      <div class="tag">destacados</div>
+      <h2>Nuestros cortes más pedidos</h2>
+      <p class="lead">Explore nuestro catálogo completo y encuentre carnes frescas, cortes especiales y productos seleccionados para cada ocasión.</p>
+    </div>
+    <div class="grid-4">
+      <div class="product-card">
+        <div class="cut-badge">Corte de res</div>
+        <div class="img-slot"><img src="/imagenes_carniceria/bistec-de-res-491x311.jpg" alt="Bistec de res"></div>
+        <div class="product-body">
+          <h3>Bistec de res</h3>
+          <p class="product-desc">Corte tierno y jugoso, Perfecto para asar, freír o preparar a la parrilla.</p>
+          <div class="product-footer">
+            <span class="price-tag">₡6.950 / kg</span>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="cut-badge">Corte de cerdo</div>
+        <div class="img-slot"><img src="/imagenes_carniceria/chuleta-de-cerdo-491x333.jpg" alt="Posta de cerdo"></div>
+        <div class="product-body">
+          <h3>Posta de cerdo</h3>
+          <p class="product-desc">Carne magra y de excelente sabor, perfecta para hornear, asar o cocinar lentamente.</p>
+          <div class="product-footer">
+            <span class="price-tag">₡4.850 / kg</span>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="cut-badge">Corte de pollo</div>
+        <div class="img-slot"><img src="/imagenes_carniceria/pechuga-de-cerdo-490x310.jpg" alt="Pechuga deshuesada"></div>
+        <div class="product-body">
+          <h3>Pechuga deshuesada</h3>
+          <p class="product-desc">Fresca, tierna y versátil, ideal para recetas saludables y de todos los días.</p>
+          <div class="product-footer">
+            <span class="price-tag">₡5.200 / kg</span>
+          </div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="cut-badge">Costilla de res</div>
+        <div class="img-slot"><img src="/imagenes_carniceria/costilla-de-res-491x310.jpg" alt="Costilla de res"></div>
+        <div class="product-body">
+          <h3>Costilla de res</h3>
+          <p class="product-desc">Corte con gran sabor y jugosidad, perfecto para parrillas, hornos y cocción lenta.</p>
+          <div class="product-footer">
+            <span class="price-tag">₡6.500 / kg</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="view-all">
+      <a href="productos.html" class="btn btn-ghost">Ver catálogo completo</a>
+    </div>
+  </div>
+</section>
+
+<section class="seccion-testimonios">
+  <div class="wrap reveal">
+    <div class="section-head">
+      <div class="tag">testimonios</div>
+      <h2>Lo que dicen nuestros clientes</h2>
+    </div>
+    <div class="grid-2">
+      <div class="quote-card">
+        <div class="quote-mark">"</div>
+        <p class="quote">"Siempre encuentro carne fresca y de excelente calidad. La atención es muy amable y los cortes siempre cumplen mis expectativas."</p>
+        <div class="person">
+          <div class="avatar"></div>
+          <div><div class="name">María Rodríguez</div><div class="role">Cliente frecuente</div></div>
+        </div>
+      </div>
+      <div class="quote-card">
+        <div class="quote-mark">"</div>
+        <p class="quote">"La calidad de los productos es excelente y se nota la frescura en cada compra. Sin duda es mi carnicería de confianza."</p>
+        <div class="person">
+          <div class="avatar"></div>
+          <div><div class="name">Juan Pérez</div><div class="role">Cliente frecuente</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section-cta">
+  <div class="cta-band reveal">
+    <div class="wrap">
+      <div>
+        <h2 class="cta-title">¡Haga su pedido hoy y disfrute de la mejor calidad!</h2>
+        <p class="lead cta-lead">Contáctenos y permita que nuestro equipo le ayude a elegir los mejores cortes para su hogar, negocio o parrillada. Calidad, frescura y atención personalizada en cada compra.</p>
+      </div>
+      <a href="contacto.html" class="btn btn-primary btn-pedido">Hacer pedido</a>
+    </div>
+  </div>
+</section>
+
+<footer class="mi-footer">
+  <div class="wrap">
+    <div class="logo logo-footer"><img class="img-footer" src="/imagenes_carniceria/Corte_fresco_invertido.jpg" alt="Logo de la carniceria"></div>
+    <ul class="footer-links">
+      <li><a href="productos.html">Productos</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+    </ul>
+    <div class="footer-copy">© 2026 Corte Fresco. Todos los derechos reservados.</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
