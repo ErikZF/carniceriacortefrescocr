@@ -241,10 +241,9 @@ nav.wrap{
   font-size:13px; color: var(--ink-soft); font-family: var(--font-tag);
 }
 
-
-
-
-
+@media (max-width: 900px){
+  .promo-grid{ grid-template-columns: 1fr; }
+}
 
 /* ---------- PAGE HERO (banner interno para páginas que no son inicio) ---------- */
 .page-hero{
